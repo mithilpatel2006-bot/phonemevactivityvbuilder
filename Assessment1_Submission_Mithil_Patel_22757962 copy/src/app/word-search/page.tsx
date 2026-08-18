@@ -1,0 +1,2 @@
+import WordSearchBuilder from "@/components/WordSearchBuilder";
+export default function WordSearchPage(){return <div className="page"><span className="eyebrow">Activity builder</span><h1 className="page-title">Phoneme Word Search</h1><p className="lede">Generate a small HCE phoneme word search using a fixed Assessment 1 list, preview it and download the playable activity.</p><WordSearchBuilder/></div>}
